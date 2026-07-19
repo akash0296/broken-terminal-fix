@@ -1,0 +1,36 @@
+harbor run -p log-report -a oracle (reward 1)
+============================================
+
+reward.txt
+----------
+1
+
+ctrf summary
+------------
+tests: 3
+passed: 3
+failed: 0
+skipped: 0
+
+test_outputs.py::test_total_requests: passed
+test_outputs.py::test_unique_ips: passed
+test_outputs.py::test_top_path: passed
+
+
+harbor run -p log-report --agent nop (reward 0)
+===============================================
+
+reward.txt
+----------
+0
+
+ctrf summary
+------------
+tests: 3
+passed: 0
+failed: 3
+skipped: 0
+
+test_outputs.py::test_total_requests: failed
+test_outputs.py::test_unique_ips: failed
+test_outputs.py::test_top_path: failed

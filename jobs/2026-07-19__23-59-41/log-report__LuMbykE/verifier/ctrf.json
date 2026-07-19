@@ -1,0 +1,56 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 0,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784485787.6844122,
+            "stop": 1784485787.7055027
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0021911019999834025,
+                "start": 1784485787.6907456,
+                "stop": 1784485787.7004697,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_total_requests():\n        \"\"\"total_requests matches non-empty log lines.\"\"\"\n>       assert _load_report()[\"total_requests\"] == EXPECTED[\"total_requests\"]\n               ^^^^^^^^^^^^^^\n\n/tests/test_outputs.py:23: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def _load_report() -> dict:\n>       assert REPORT_PATH.exists(), \"no report.json found\"\nE       AssertionError: no report.json found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:15: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_report_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0007606029999749353,
+                "start": 1784485787.7006257,
+                "stop": 1784485787.7030845,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_unique_ips():\n        \"\"\"unique_ips matches distinct client IPs.\"\"\"\n>       assert _load_report()[\"unique_ips\"] == EXPECTED[\"unique_ips\"]\n               ^^^^^^^^^^^^^^\n\n/tests/test_outputs.py:28: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def _load_report() -> dict:\n>       assert REPORT_PATH.exists(), \"no report.json found\"\nE       AssertionError: no report.json found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:15: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_report_top_path",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0006088570000173377,
+                "start": 1784485787.7032242,
+                "stop": 1784485787.7052839,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_top_path():\n        \"\"\"top_path is the most frequent request path.\"\"\"\n>       assert _load_report()[\"top_path\"] == EXPECTED[\"top_path\"]\n               ^^^^^^^^^^^^^^\n\n/tests/test_outputs.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def _load_report() -> dict:\n>       assert REPORT_PATH.exists(), \"no report.json found\"\nE       AssertionError: no report.json found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:15: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
